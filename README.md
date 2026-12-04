@@ -1,4 +1,4 @@
-<img width="1242" height="1211" alt="image" src="https://github.com/user-attachments/assets/ca527c6a-5aea-422c-a660-445dc9257685" /># Tabler Theme for phpMyAdmin
+# Tabler Theme for phpMyAdmin
 
 A clean, modern [Tabler](https://tabler.io/)-inspired theme for **phpMyAdmin 5.1 / 5.2**, combining the Tabler Design System (`@tabler/core` v1.7.5) and crisp [Tabler Icons](https://tabler.io/icons) into a unified, distraction-free database management interface.
 
