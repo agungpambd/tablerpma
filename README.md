@@ -12,7 +12,7 @@ A clean, modern [Tabler](https://tabler.io/)-inspired theme for **phpMyAdmin 5.1
 
 ## Features
 
-- **Tabler Design System**: Clean white card surfaces, subtle borders (`#e6e7e9`), `#f6f8fb` canvas background, and Inter typography.
+- **Tabler Design System**: Clean white card surfaces, subtle borders, canvas background, and Inter typography.
 - **Tabler Icons & Custom Logo**: Crisp SVG/PNG Tabler icons across navigation, tables, toolbars, and action buttons, plus a custom Tabler-styled `phpMyAdmin` vector logo (`img/logo_tabler.svg`).
 - **Polished Data Tables**: Sticky table headers (`top: 0`), full-row zebra striping, clean hover/selected row highlights, and sortable column indicators.
 - **Unified Controls & Forms**: Consistent Tabler buttons, aligned `input-group` toolbars, pill-style toggle switches (`.form-switch` and phpMyAdmin AJAX toggles), and styled file inputs.
