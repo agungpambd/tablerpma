@@ -1,0 +1,205 @@
+// ==========================================================================
+// Tabler Design System - SCSS Variables & Tokens
+// References: https://tabler.io
+//             @tabler/core (v1.7.5)
+// ==========================================================================
+
+// --- Tabler Colors ---
+$tblr-blue:    #066ac9;
+$tblr-azure:   #4299e1;
+$tblr-indigo:  #4263eb;
+$tblr-purple:  #ae3ec9;
+$tblr-pink:    #d6336c;
+$tblr-red:     #d63939;
+$tblr-orange:  #f76707;
+$tblr-yellow:  #f59f00;
+$tblr-lime:    #74b816;
+$tblr-green:   #2fb344;
+$tblr-teal:    #0ca678;
+$tblr-cyan:    #17a2b8;
+
+// --- Tabler Grays ---
+$gray-100: #f8fafc;
+$gray-200: #f1f5f9;
+$gray-300: #e2e8f0;
+$gray-400: #cbd5e1;
+$gray-500: #94a3b8;
+$gray-600: #64748b;
+$gray-700: #475569;
+$gray-800: #1e293b;
+$gray-900: #0f172a;
+$black:    #000000;
+$white:    #ffffff;
+
+// --- Tabler Theme Palette ---
+$primary:   $tblr-blue;
+$secondary: $gray-600;
+$success:   $tblr-green;
+$info:      $tblr-azure;
+$warning:   $tblr-orange;
+$danger:    $tblr-red;
+$light:     $gray-100;
+$dark:      $gray-900;
+
+$blue:      $tblr-blue;
+$green:     $tblr-green;
+$red:       $tblr-red;
+$yellow:    $tblr-yellow;
+
+// Body & Typography
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, San Francisco, Segoe UI, Roboto, Helvetica Neue, sans-serif;
+$font-family-monospace:  ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+$font-size-base:         0.875rem; // 14px Tabler standard
+$line-height-base:       1.4285714286;
+
+$body-bg:    #f6f8fb;
+$body-color: #182433;
+
+// Border radii
+$border-radius:         4px;
+$border-radius-sm:      2px;
+$border-radius-lg:      8px;
+$border-radius-xl:      12px;
+$border-radius-xxl:     16px;
+$border-radius-pill:    100rem;
+
+// Border color
+$border-color: #e6e7e9;
+
+// Links
+$link-color:            $tblr-blue;
+$link-hover-color:      #0558a5;
+$link-decoration:       none;
+$link-hover-decoration: underline;
+
+// Focus ring
+$focus-ring-width:   2px;
+$focus-ring-opacity: 0.25;
+$focus-ring-color:   $tblr-blue;
+
+// Buttons
+$btn-border-radius:    4px;
+$btn-border-radius-sm: 2px;
+$btn-border-radius-lg: 6px;
+$btn-font-weight:      500;
+$btn-padding-y:        0.4375rem;
+$btn-padding-x:        0.875rem;
+$btn-font-size:        0.875rem;
+$btn-line-height:      1.4285714286;
+
+// Forms
+$input-bg:                 #ffffff;
+$input-border-color:       #dce1e7;
+$input-border-radius:      4px;
+$input-focus-border-color: #90cdf4;
+$input-focus-box-shadow:   0 0 0 0.25rem rgba(6, 106, 201, 0.25);
+$input-padding-y:          0.4375rem;
+$input-padding-x:          0.75rem;
+$input-font-size:          0.875rem;
+
+$form-check-input-border-radius: 3px;
+$form-check-input-checked-bg-color: $tblr-blue;
+$form-check-input-checked-border-color: $tblr-blue;
+
+// Cards
+$card-border-radius: 8px;
+$card-border-color:  #e6e7e9;
+$card-cap-bg:        #ffffff;
+$card-bg:            #ffffff;
+$card-box-shadow:    0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.02);
+
+// List Groups (Tabler clean white list items)
+$list-group-bg:             #ffffff;
+$list-group-disabled-bg:    #ffffff;
+$list-group-color:          #182433;
+$list-group-border-color:   #e6e7e9;
+$list-group-item-padding-y: 0.65rem;
+$list-group-item-padding-x: 1.25rem;
+
+// Tables
+$table-color:          #182433;
+$table-bg:             #ffffff;
+$table-border-color:   #e6e7e9;
+$table-hover-bg:       #f8fafc;
+$table-striped-bg:     #f8fafc;
+$table-cell-padding-y: 0.5rem;
+$table-cell-padding-x: 0.75rem;
+
+// Modals
+$modal-content-border-radius: 8px;
+$modal-content-border-color:  #e6e7e9;
+$modal-content-box-shadow-xs: 0 4px 6px -2px rgba(24, 36, 51, 0.12), 0 10px 15px -3px rgba(24, 36, 51, 0.2);
+
+// Dropdowns
+$dropdown-border-radius: 6px;
+$dropdown-border-color:  #e6e7e9;
+$dropdown-box-shadow:    0 2px 4px -1px rgba(24, 36, 51, 0.15), 0 4px 6px -1px rgba(24, 36, 51, 0.2);
+
+// Breadcrumbs
+$breadcrumb-padding-y:            0.35rem;
+$breadcrumb-padding-x:            1rem;
+$breadcrumb-navbar-padding-y:     0.5rem;
+$breadcrumb-navbar-padding-x:     1.5rem;
+$breadcrumb-navbar-margin-bottom: 0;
+$breadcrumb-navbar-bg:            #ffffff;
+$breadcrumb-divider-color:        #94a3b8;
+
+// Navigation
+$navigation-width: 250px;
+
+// --- Tabler Design Token Aliases (Seamless Component Integration) ---
+$brand-80:  $tblr-blue; // #066ac9
+$brand-70:  #0558a5;
+$brand-60:  #044684;
+$brand-140: #90cdf4;
+$brand-160: #e8f1fb;
+
+$color-neutral-bg-1:          #ffffff;
+$color-neutral-bg-1-hover:    #f8fafc;
+$color-neutral-bg-2:          #f8fafc;
+$color-neutral-bg-2-hover:    #f1f5f9;
+$color-neutral-bg-2-pressed:  #e2e8f0;
+$color-neutral-bg-3:          #f6f8fb;
+
+$color-neutral-fg-1:          #182433;
+$color-neutral-fg-2:          #475569;
+$color-neutral-fg-3:          #626976;
+$color-neutral-fg-4:          #94a3b8;
+$color-neutral-fg-disabled:   #cbd5e1;
+
+$color-neutral-stroke-1:               #dce1e7;
+$color-neutral-stroke-1-hover:         #94a3b8;
+$color-neutral-stroke-2:               #e6e7e9;
+$color-neutral-stroke-3:               #f1f5f9;
+$color-neutral-stroke-accessible:       #626976;
+$color-neutral-stroke-acc:              #626976;
+$color-neutral-stroke-accessible-hover: #182433;
+
+$color-status-success-bg-1:      #eef9ee;
+$color-status-success-bg-2:      $tblr-green;
+$color-status-success-fg-1:      #1f752d;
+$color-status-success-fg-2:      $tblr-green;
+$color-status-success-border-1:  #c2ebd0;
+
+$color-status-danger-bg-1:       #fbebeb;
+$color-status-danger-bg-2:       $tblr-red;
+$color-status-danger-fg-1:       #922727;
+$color-status-danger-fg-2:       $tblr-red;
+$color-status-danger-border-1:   #f6c4c4;
+
+$color-status-warning-bg-1:      #fef4e6;
+$color-status-warning-bg-2:      $tblr-orange;
+$color-status-warning-fg-1:      #9e4204;
+$color-status-warning-fg-2:      $tblr-orange;
+$color-status-warning-border-1:  #fcd2b4;
+
+$color-status-info-bg:           #ecf5fc;
+$color-status-info-border:       #c6e0f6;
+$color-status-info-fg:           $tblr-blue;
+
+$status-danger-primary:  $tblr-red;
+$status-success-primary: $tblr-green;
+$status-warning-primary: $tblr-orange;
+$status-info-primary:    $tblr-azure;
+
+

@@ -1,0 +1,11 @@
+{
+    "name": "TablerPMA",
+    "version": "1.0",
+    "description": "Tabler theme for phpMyAdmin with Tabler Core UI & Tabler Icons",
+    "author": "phpMyAdmin developers, Tabler, agungpambd",
+    "url": "https://tabler.io/",
+    "supports": [
+        "5.1",
+        "5.2"
+    ]
+}

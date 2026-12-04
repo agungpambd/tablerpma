@@ -1,0 +1,141 @@
+// ==========================================================================
+// Form styles for Fluent 2 Design System
+// Reference: @fluentui/react-components Input, Select, Checkbox, Radio, Switch
+// ==========================================================================
+
+select#fieldsSelect,
+textarea#sqlquery {
+  height: 20rem;
+}
+
+.form-label,
+label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: $color-neutral-fg-1;
+  margin-bottom: 4px;
+}
+
+.form-control,
+.form-select,
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="search"],
+select,
+textarea {
+  font-family: inherit;
+  font-size: 0.875rem;
+  color: $color-neutral-fg-1;
+  background-color: $color-neutral-bg-1;
+  border: 1px solid $color-neutral-stroke-1;
+  border-bottom: 2px solid $color-neutral-stroke-acc !important;
+  border-radius: 4px;
+  height: 32px;
+  padding: 0 10px;
+  transition: border-bottom-color 0.15s ease, border-color 0.15s ease;
+
+  &:hover:not(:disabled):not([readonly]) {
+    border-bottom-color: $color-neutral-fg-2 !important;
+  }
+
+  &:focus {
+    color: $color-neutral-fg-1;
+    background-color: $color-neutral-bg-1;
+    border-color: $color-neutral-stroke-1;
+    border-bottom-color: $brand-80 !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  &:disabled,
+  &[readonly] {
+    background-color: $color-neutral-bg-3;
+    border-color: $color-neutral-stroke-2;
+    border-bottom-color: $color-neutral-stroke-2 !important;
+    color: $color-neutral-fg-disabled;
+    cursor: not-allowed;
+  }
+}
+
+textarea,
+textarea.form-control {
+  height: auto;
+  padding: 8px 10px;
+}
+
+// Fluent Select with clean chevron
+.form-select,
+select {
+  padding-right: 2rem;
+  cursor: pointer;
+}
+
+// Checkboxes and Radios (Fluent 2)
+.form-check {
+  min-height: 1.4rem;
+  padding-left: 1.6em;
+  margin-bottom: 0.35rem;
+
+  .form-check-input {
+    width: 16px;
+    height: 16px;
+    float: left;
+    margin-left: -1.6em;
+    margin-top: 0.2em;
+    background-color: $color-neutral-bg-1;
+    border: 1px solid $color-neutral-stroke-acc;
+    border-radius: 3px;
+    transition: background-color 0.1s ease, border-color 0.1s ease;
+
+    &:hover:not(:disabled) {
+      border-color: $color-neutral-fg-1;
+    }
+
+    &:focus {
+      border-color: $brand-80;
+      outline: 2px solid $brand-80;
+      outline-offset: 1px;
+    }
+
+    &:checked {
+      background-color: $brand-80;
+      border-color: $brand-80;
+    }
+  }
+
+  .form-check-label {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: $color-neutral-fg-1;
+    cursor: pointer;
+  }
+}
+
+.form-check-input[type="checkbox"] {
+  border-radius: 3px;
+}
+
+.form-check-input[type="radio"] {
+  border-radius: 9999px;
+}
+
+// Fluent Switch Toggle
+.form-switch {
+  padding-left: 2.8em;
+
+  .form-check-input {
+    width: 40px;
+    height: 20px;
+    margin-left: -2.8em;
+    border-radius: 9999px;
+    background-color: $color-neutral-bg-1;
+    border: 1px solid $color-neutral-stroke-acc;
+
+    &:checked {
+      background-color: $brand-80;
+      border-color: $brand-80;
+    }
+  }
+}

@@ -1,0 +1,116 @@
+// ==========================================================================
+// Table styles for Fluent 2 Design System
+// Reference: @fluentui/react-components DataGrid / Table
+// ==========================================================================
+
+.table,
+table.data {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 1.25rem;
+  background-color: $color-neutral-bg-1;
+  color: $color-neutral-fg-1;
+  border: 1px solid $color-neutral-stroke-2;
+  border-radius: 8px;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.14);
+
+  thead th {
+    background-color: $color-neutral-bg-2;
+    color: $color-neutral-fg-1;
+    font-weight: 600;
+    font-size: 0.75rem;
+    padding: 8px 12px;
+    border-bottom: 1px solid $color-neutral-stroke-2;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    text-align: left;
+    white-space: nowrap;
+    vertical-align: middle;
+    transition: background-color 0.1s ease;
+
+    &:hover {
+      background-color: $color-neutral-bg-1-hover;
+    }
+
+    a {
+      color: $color-neutral-fg-1;
+      text-decoration: none;
+      font-weight: 600;
+
+      &:hover {
+        color: $brand-80;
+        text-decoration: none;
+      }
+    }
+  }
+
+  tbody td,
+  tbody th,
+  td {
+    padding: 8px 12px;
+    font-size: 0.875rem;
+    border-bottom: 1px solid $color-neutral-stroke-3;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    vertical-align: middle;
+    transition: background-color 0.1s ease;
+
+    > span:empty::before {
+      content: "\200b";
+    }
+  }
+
+  // Row hover
+  tbody tr:hover {
+    background-color: $color-neutral-bg-1-hover !important;
+  }
+
+  // Marked / Selected row in Fluent 2
+  tbody tr.marked,
+  tbody tr.selected {
+    background-color: $brand-160 !important;
+    color: $color-neutral-fg-1;
+    box-shadow: inset 3px 0 0 $brand-80;
+
+    td,
+    th {
+      background-color: transparent !important;
+    }
+  }
+
+  tfoot td,
+  tfoot th {
+    background-color: $color-neutral-bg-2;
+    border-top: 2px solid $color-neutral-stroke-2;
+    padding: 8px 12px;
+    font-weight: 600;
+  }
+}
+
+// Table wrapper cards
+.table-responsive,
+.table-responsive-md {
+  border: 1px solid $color-neutral-stroke-2;
+  border-radius: 8px;
+  background-color: $color-neutral-bg-1;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.14);
+  margin-bottom: 1.25rem;
+
+  .table,
+  table.data {
+    border: none;
+    border-radius: 0;
+    margin-bottom: 0;
+    box-shadow: none;
+  }
+}
+
+.table th.position-sticky,
+table.data th.position-sticky {
+  top: 0 !important;
+  z-index: 2;
+  background-color: #f8fafc !important;
+}

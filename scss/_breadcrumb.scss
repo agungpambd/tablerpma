@@ -1,0 +1,57 @@
+// ==========================================================================
+// Breadcrumb styles for Fluent 2 Design System
+// Reference: @fluentui/react-components Breadcrumb
+// ==========================================================================
+
+.breadcrumb-navbar {
+  padding: $breadcrumb-navbar-padding-y $breadcrumb-navbar-padding-x;
+  margin-bottom: $breadcrumb-navbar-margin-bottom;
+  background-color: $color-neutral-bg-1;
+  border-bottom: 1px solid $color-neutral-stroke-2;
+  display: flex;
+  align-items: center;
+
+  .breadcrumb {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    font-size: 0.875rem;
+  }
+
+  .breadcrumb-item {
+    display: inline-flex;
+    align-items: center;
+    color: $color-neutral-fg-2;
+
+    a {
+      color: $brand-80;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.1s ease;
+
+      &:hover {
+        color: $brand-70;
+        text-decoration: underline;
+      }
+    }
+
+    &.active {
+      color: $color-neutral-fg-1;
+      font-weight: 600;
+    }
+
+    +.breadcrumb-comment {
+      padding-left: 0.5rem;
+      color: $color-neutral-fg-4;
+      font-size: 0.75rem;
+    }
+
+    .icon {
+      margin: 0 4px 0 0;
+      vertical-align: middle;
+    }
+  }
+}

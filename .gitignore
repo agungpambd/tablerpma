@@ -1,0 +1,11 @@
+# Build artifacts / source maps
+css/*.map
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.vscode/
+.idea/
+node_modules/

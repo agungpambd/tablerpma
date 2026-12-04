@@ -1,0 +1,150 @@
+// ==========================================================================
+// CodeMirror styles for Fluent 2 Design System
+// Reference: VS Code & Cascadia Code typography
+// ==========================================================================
+
+$textarea-cols: 40;
+$textarea-rows: 15;
+
+.CodeMirror {
+  height: 20rem;
+  border: 1px solid $color-neutral-stroke-2;
+  border-radius: 4px;
+  font-family: "Cascadia Code", "Cascadia Mono", Consolas, "Segoe UI Mono", monospace;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  background-color: $color-neutral-bg-1;
+  color: $color-neutral-fg-1;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &.CodeMirror-focused {
+    border-color: $brand-80;
+    box-shadow: 0 0 0 1px $brand-80;
+  }
+}
+
+.CodeMirror-gutters {
+  background-color: $color-neutral-bg-2;
+  border-right: 1px solid $color-neutral-stroke-2;
+  color: $color-neutral-fg-4;
+}
+
+.CodeMirror-linenumber {
+  color: $color-neutral-fg-4;
+  font-size: 0.75rem;
+}
+
+.CodeMirror-cursor {
+  border-left: 2px solid $brand-80;
+}
+
+// Code mirror default style
+.CodeMirror.cm-s-default {
+  div.CodeMirror-scroll {
+    margin-right: 0;
+    padding-bottom: 0;
+  }
+}
+
+#inline_editor_outer .CodeMirror {
+  height: ceil($textarea-rows * 0.4em);
+}
+
+.insertRowTable .CodeMirror {
+  min-height: ceil($textarea-rows * 0.6em);
+  min-width: ceil($textarea-cols * 0.6em);
+  border: 1px solid $color-neutral-stroke-1;
+}
+
+#pma_console .CodeMirror-gutters {
+  background-color: initial;
+  border: none;
+}
+
+// Modern VS Code syntax palette
+span {
+
+  &.cm-keyword,
+  &.cm-statement-verb {
+    color: #005fb8;
+    font-weight: 600;
+  }
+
+  &.cm-variable {
+    color: $color-neutral-fg-1;
+  }
+
+  &.cm-comment {
+    color: #008000;
+    font-style: italic;
+  }
+
+  &.cm-mysql-string,
+  &.cm-string {
+    color: #a31515;
+  }
+
+  &.cm-operator {
+    color: #795e26;
+  }
+
+  &.cm-mysql-word {
+    color: $color-neutral-fg-1;
+  }
+
+  &.cm-builtin {
+    color: #795e26;
+  }
+
+  &.cm-variable-2 {
+    color: #001080;
+  }
+
+  &.cm-variable-3 {
+    color: #267f99;
+  }
+
+  &.cm-separator {
+    color: $color-neutral-fg-1;
+  }
+
+  &.cm-number {
+    color: #098658;
+  }
+}
+
+.autocomplete-column-name {
+  display: inline-block;
+}
+
+.autocomplete-column-hint {
+  display: inline-block;
+  float: right;
+  color: $color-neutral-fg-4;
+  margin-left: 1em;
+}
+
+.CodeMirror-hints {
+  z-index: 1999;
+  background-color: $color-neutral-bg-1;
+  border: 1px solid $color-neutral-stroke-2;
+  border-radius: 6px;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.14);
+  font-family: "Cascadia Code", "Cascadia Mono", Consolas, monospace;
+  font-size: 0.8125rem;
+}
+
+.CodeMirror-lint-tooltip {
+  z-index: 2000;
+  font-family: inherit;
+  background-color: $color-neutral-bg-1;
+  border: 1px solid $color-neutral-stroke-2;
+  border-radius: 4px;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.14);
+  padding: 4px 8px;
+
+  code {
+    font-family: "Cascadia Code", Consolas, monospace;
+    font-weight: 600;
+  }
+}
