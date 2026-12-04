@@ -1,8 +1,13 @@
-# Tabler Theme for phpMyAdmin
+<img width="1242" height="1211" alt="image" src="https://github.com/user-attachments/assets/ca527c6a-5aea-422c-a660-445dc9257685" /># Tabler Theme for phpMyAdmin
 
 A clean, modern [Tabler](https://tabler.io/)-inspired theme for **phpMyAdmin 5.1 / 5.2**, combining the Tabler Design System (`@tabler/core` v1.7.5) and crisp [Tabler Icons](https://tabler.io/icons) into a unified, distraction-free database management interface.
 
 > **Note:** This is an unofficial theme for phpMyAdmin and is not affiliated with or endorsed by the official Tabler or phpMyAdmin teams.
+
+## Preview
+<img width="2210" height="1438" alt="msedge_1BqrTdf4OC" src="https://github.com/user-attachments/assets/ffec9b4a-18c7-4a20-8023-6b4880d1133d" />
+<img width="2210" height="1438" alt="msedge_kP4z8uU0UH" src="https://github.com/user-attachments/assets/5ab0655d-16b4-4b48-8990-acb2bf5d498c" />
+<img width="2210" height="1438" alt="msedge_B0e2bKFQJr" src="https://github.com/user-attachments/assets/8b4dabdd-2740-42a4-b186-c12a77a24d0f" />
 
 
 ## Features
